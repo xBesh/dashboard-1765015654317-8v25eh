@@ -1,0 +1,13 @@
+src/
+├── components/        # Reusable components
+│   ├── Layout.tsx    # Main layout wrapper
+│   ├── Sidebar.tsx   # Navigation sidebar
+│   └── Header.tsx    # Top header bar
+├── pages/            # Page components
+│   ├── Dashboard.tsx # Main dashboard
+│   ├── Analytics.tsx # Analytics page
+│   ├── Reports.tsx   # Reports page
+│   └── Settings.tsx  # Settings page
+├── App.tsx           # Root component with routing
+├── main.tsx          # Application entry point
+└── styles.css        # Global styles
